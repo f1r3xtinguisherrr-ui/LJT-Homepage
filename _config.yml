@@ -194,7 +194,7 @@ keep_files:
   - .git
   - .svn
 encoding: "utf-8"
-markdown_ext: "markdown,mkdown,mkdn,md,mdown"
+markdown_ext: "markdown,mkdown,mkdn,md"
 
 # Conversion
 markdown: kramdown
@@ -228,8 +228,7 @@ collections:
     permalink: /:collection/:path/
   talks:
     output: true
-  posts:
-    output: true
+    permalink: /:collection/:path/
 
 # These settings control how pages and collections are included in the site
 defaults:
