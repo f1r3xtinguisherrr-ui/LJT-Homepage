@@ -21,6 +21,7 @@ First-year PhD candidate at HKUST NLP Group. My research focuses on natural lang
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024–Present)
 - **B.Eng.**, Shanghai Jiao Tong University (2020–2024)
+- **Advisors**: Professor Junxian He (Ph.D. supervisor; previously advised during undergraduate studies at SJTU)
 - Received the Zhiyuan Honor Scholarship at Shanghai Jiao Tong University
 
 ## Research Experience
